@@ -35,14 +35,20 @@ Output: 5
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41 MB  
-**Submitted:** 2026-12-05T11:11:46.463Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 41.9 MB (beats 23.85%)  
+**Submitted:** 2026-12-05T11:13:00.047Z  
 
 ```java
 class Solution {
     public int getSum(int a, int b) {
-       return a+b; 
+       while(b != 0) {
+            int carry = (a & b) << 1;
+            a = a ^ b;
+            b = carry;
+        }
+
+        return a;
     }
 }
 ```
