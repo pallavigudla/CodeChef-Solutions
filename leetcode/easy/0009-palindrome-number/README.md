@@ -50,9 +50,9 @@ Explanation: Reads 01 from right to left. Therefore it is not a palindrome.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 17 ms (beats 10.14%)  
-**Memory:** 45.5 MB (beats 61.71%)  
-**Submitted:** 2026-11-23T15:42:59.962Z  
+**Runtime:** 9 ms (beats 87.01%)  
+**Memory:** 45.6 MB (beats 30.11%)  
+**Submitted:** 2026-12-07T12:58:07.104Z  
 
 ```java
 class Solution {
