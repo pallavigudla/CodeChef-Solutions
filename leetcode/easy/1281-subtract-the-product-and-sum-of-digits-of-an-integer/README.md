@@ -44,8 +44,8 @@ Result = 32 - 11 = 21
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 41.5 MB (beats 81.88%)  
-**Submitted:** 2026-12-05T11:42:40.059Z  
+**Memory:** 41.4 MB (beats 90.30%)  
+**Submitted:** 2026-12-07T12:05:56.635Z  
 
 ```java
 
@@ -53,17 +53,13 @@ class Solution {
     public int subtractProductAndSum(int n) {
         int sum = 0;
         int product = 1;
-
-        while (n > 0) {
-            int r = n % 10;
-
-            sum += r;
-            product *= r;
-
-            n = n / 10;
+        while(n>0){
+            int r =n%10;
+            sum +=r;
+            product *=r;
+            n = n/10;
         }
-
-        return product - sum;
+        return product-sum;
     }
 }
 
