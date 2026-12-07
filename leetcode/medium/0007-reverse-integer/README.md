@@ -47,7 +47,7 @@ Output: 21
 **Language:** Java  
 **Runtime:** 2 ms (beats 52.30%)  
 **Memory:** 42 MB (beats 71.17%)  
-**Submitted:** 2026-12-07T12:40:55.344Z  
+**Submitted:** 2026-12-07T12:51:49.287Z  
 
 ```java
 class Solution {
