@@ -55,9 +55,9 @@ Explanation: The product of all values in the array is -1, and signFunc(-1) = -1
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 44.9 MB (beats 27.48%)  
-**Submitted:** 2026-12-08T06:30:51.096Z  
+**Runtime:** 1 ms (beats 64.74%)  
+**Memory:** 45.1 MB (beats 10.63%)  
+**Submitted:** 2026-12-08T06:33:40.161Z  
 
 ```java
 class Solution {
@@ -65,10 +65,13 @@ class Solution {
         int pro = 1;
         for (int i = 0; i < nums.length; i++) {
             if (nums[i] == 0) {
-                return 0;
+            return 0;
             }
-            else if (nums[i] < 0) {
-                pro = pro * -1;
+            else if (nums[i] > 0) {
+            pro = pro * 1;
+            }
+            else {
+            pro = pro * -1;
             }
         }
         return pro;
