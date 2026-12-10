@@ -1,0 +1,23 @@
+class Solution {
+    public double average(int[] salary) {
+        int max =0;
+        int min = Integer.MAX_VALUE;
+        int sum =0;
+        for(int i =0;i<salary.length;i++){
+             if(max < salary[i]) {
+                max = salary[i];
+            }
+        }
+         for(int i = 0; i < salary.length; i++) {
+            if(min > salary[i]) {
+                min = salary[i];
+            }
+        }
+        int c = salary.length-2;
+         for(int i = 0; i < salary.length; i++) {
+            sum += salary[i];
+        }
+        int remaining = sum - max - min;
+        return (double) remaining / c;
+    }
+}
