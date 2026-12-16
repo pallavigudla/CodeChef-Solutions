@@ -48,9 +48,9 @@ Explanation: Numbers in the range [1, 9] that are divisible by 3, 5, or 7 are 3,
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.4 MB  
-**Submitted:** 2026-12-16T16:26:37.315Z  
+**Runtime:** 4 ms (beats 38.88%)  
+**Memory:** 42.1 MB (beats 58.98%)  
+**Submitted:** 2026-12-16T16:26:43.331Z  
 
 ```java
 class Solution {
