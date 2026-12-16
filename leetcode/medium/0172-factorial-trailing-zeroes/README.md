@@ -51,9 +51,9 @@ Output: 0
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.4 MB  
-**Submitted:** 2026-12-16T16:27:26.465Z  
+**Runtime:** 1 ms (beats 99.60%)  
+**Memory:** 41.6 MB (beats 90.35%)  
+**Submitted:** 2026-12-16T16:27:32.396Z  
 
 ```java
 class Solution {
